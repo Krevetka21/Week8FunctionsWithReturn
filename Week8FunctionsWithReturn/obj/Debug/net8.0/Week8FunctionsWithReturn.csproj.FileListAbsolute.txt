@@ -1,0 +1,14 @@
+C:\Users\polju\Source\Repos\Week8FunctionsWithReturn\Week8FunctionsWithReturn\bin\Debug\net8.0\Week8FunctionsWithReturn.exe
+C:\Users\polju\Source\Repos\Week8FunctionsWithReturn\Week8FunctionsWithReturn\bin\Debug\net8.0\Week8FunctionsWithReturn.deps.json
+C:\Users\polju\Source\Repos\Week8FunctionsWithReturn\Week8FunctionsWithReturn\bin\Debug\net8.0\Week8FunctionsWithReturn.runtimeconfig.json
+C:\Users\polju\Source\Repos\Week8FunctionsWithReturn\Week8FunctionsWithReturn\bin\Debug\net8.0\Week8FunctionsWithReturn.dll
+C:\Users\polju\Source\Repos\Week8FunctionsWithReturn\Week8FunctionsWithReturn\bin\Debug\net8.0\Week8FunctionsWithReturn.pdb
+C:\Users\polju\Source\Repos\Week8FunctionsWithReturn\Week8FunctionsWithReturn\obj\Debug\net8.0\Week8FunctionsWithReturn.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\polju\Source\Repos\Week8FunctionsWithReturn\Week8FunctionsWithReturn\obj\Debug\net8.0\Week8FunctionsWithReturn.AssemblyInfoInputs.cache
+C:\Users\polju\Source\Repos\Week8FunctionsWithReturn\Week8FunctionsWithReturn\obj\Debug\net8.0\Week8FunctionsWithReturn.AssemblyInfo.cs
+C:\Users\polju\Source\Repos\Week8FunctionsWithReturn\Week8FunctionsWithReturn\obj\Debug\net8.0\Week8FunctionsWithReturn.csproj.CoreCompileInputs.cache
+C:\Users\polju\Source\Repos\Week8FunctionsWithReturn\Week8FunctionsWithReturn\obj\Debug\net8.0\Week8FunctionsWithReturn.dll
+C:\Users\polju\Source\Repos\Week8FunctionsWithReturn\Week8FunctionsWithReturn\obj\Debug\net8.0\refint\Week8FunctionsWithReturn.dll
+C:\Users\polju\Source\Repos\Week8FunctionsWithReturn\Week8FunctionsWithReturn\obj\Debug\net8.0\Week8FunctionsWithReturn.pdb
+C:\Users\polju\Source\Repos\Week8FunctionsWithReturn\Week8FunctionsWithReturn\obj\Debug\net8.0\Week8FunctionsWithReturn.genruntimeconfig.cache
+C:\Users\polju\Source\Repos\Week8FunctionsWithReturn\Week8FunctionsWithReturn\obj\Debug\net8.0\ref\Week8FunctionsWithReturn.dll
